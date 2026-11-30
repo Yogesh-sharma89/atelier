@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react'
 
-const revealSelector = 'main section, main .section-pad, main .service-list, main .detail-columns, main .contact-form-wrap, main .simple-grid, main .listing-body'
+const revealSelector = 'main section:not(.hero), main .section-pad, main .service-list, main .detail-columns, main .contact-form-wrap, main .simple-grid, main .listing-body'
 
 export function ScrollReveal() {
   useEffect(() => {
