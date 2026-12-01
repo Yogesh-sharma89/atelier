@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from 'next'
 import { Header, Footer, MobileActions } from '@/components/site-shell'
 import { business } from '@/data/business'
 import { IntroLoader } from '@/components/intro-loader'
-import { ScrollReveal } from '@/components/scroll-reveal'
 import './globals.css'
 
 import { siteUrl } from '@/data/site-url'
@@ -51,4 +50,4 @@ export const metadata: Metadata = {
   },
 }
 export const viewport:Viewport={width:'device-width',initialScale:1,themeColor:'#f4f0e8',colorScheme:'light'}
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en-IN" data-scroll-behavior="smooth"><body className="antialiased" style={{'--brass':business.accent} as React.CSSProperties}><ScrollReveal/><IntroLoader/><Header/>{children}<Footer/><MobileActions/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:businessSchemaJson}}/></body></html>}
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en-IN" data-scroll-behavior="smooth"><body className="antialiased" style={{'--brass':business.accent} as React.CSSProperties}><IntroLoader/><Header/>{children}<Footer/><MobileActions/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:businessSchemaJson}}/></body></html>}

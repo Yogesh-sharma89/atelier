@@ -21,3 +21,8 @@ export const business = {
   accent: '#b58a58',
   verifiedListingSlugs: [] as string[],
 } as const
+
+export function getServiceAreaFilterValue(areaName: string) {
+  const area = areaName.split(' ·')[0]
+  return area.replace(new RegExp(`(?:,\\s*|\\s+)${business.locality}$`, 'i'), '').trim()
+}
